@@ -1,0 +1,15 @@
+
+
+
+// Instantiate the module
+E_MD instance_name (
+    .clk(clk), 
+    .reset(reset), 
+    .rs(rs), 
+    .rt(rt), 
+    .E_type(E_type), 
+    .E_busy(E_busy), 
+    .MDout(MDout)
+    );
+
+

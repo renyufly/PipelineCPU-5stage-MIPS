@@ -1,0 +1,12 @@
+
+
+
+// Instantiate the module
+M_BE instance_name (
+    .M_Lctrl(M_Lctrl), 
+    .A(A), 
+    .M_MemWrite(M_MemWrite), 
+    .m_data_byteen(m_data_byteen)
+    );
+
+

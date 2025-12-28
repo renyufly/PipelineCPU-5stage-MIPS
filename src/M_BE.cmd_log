@@ -1,0 +1,1 @@
+vhdtdtfi -lang verilog -prj P6_CPU_V001 -o D:/iseProject/P6_CPU/P6_CPU_V001/M_BE.tfi -lib work D:/iseProject/P6_CPU/P6_CPU_V001//M_BE.v -module M_BE -template D:/ISE/14.7/ISE_DS/ISE//data/tfi.tft -deleteonerror 

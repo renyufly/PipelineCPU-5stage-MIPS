@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- IMPORTANT: This is an internal file that has been generated
+     by the Xilinx ISE software.  Any direct editing or
+     changes made to this file may result in unpredictable
+     behavior or data corruption.  It is strongly advised that
+     users do not edit the contents of this file. -->
+<messages>
+<msg type="warning" file="HDLCompiler" num="1016" delta="unknown" >"D:/iseProject/P6_CPU/P6_CPU_V001/mips.v" Line 77: Port <arg fmt="%s" index="1">E_ALUctrl</arg> is not connected to this instance
+</msg>
+
+<msg type="warning" file="HDLCompiler" num="1016" delta="unknown" >"D:/iseProject/P6_CPU/P6_CPU_V001/mips.v" Line 95: Port <arg fmt="%s" index="1">shamt</arg> is not connected to this instance
+</msg>
+
+<msg type="warning" file="HDLCompiler" num="1016" delta="unknown" >"D:/iseProject/P6_CPU/P6_CPU_V001/mips.v" Line 171: Port <arg fmt="%s" index="1">D_WD3</arg> is not connected to this instance
+</msg>
+
+<msg type="warning" file="HDLCompiler" num="1016" delta="unknown" >"D:/iseProject/P6_CPU/P6_CPU_V001/mips.v" Line 191: Port <arg fmt="%s" index="1">D_equal</arg> is not connected to this instance
+</msg>
+
+<msg type="warning" file="HDLCompiler" num="1016" delta="unknown" >"D:/iseProject/P6_CPU/P6_CPU_V001/mips.v" Line 201: Port <arg fmt="%s" index="1">op</arg> is not connected to this instance
+</msg>
+
+<msg type="warning" file="HDLCompiler" num="1016" delta="unknown" >"D:/iseProject/P6_CPU/P6_CPU_V001/mips.v" Line 234: Port <arg fmt="%s" index="1">E_WD3</arg> is not connected to this instance
+</msg>
+
+<msg type="warning" file="HDLCompiler" num="1016" delta="unknown" >"D:/iseProject/P6_CPU/P6_CPU_V001/mips.v" Line 255: Port <arg fmt="%s" index="1">D_equal</arg> is not connected to this instance
+</msg>
+
+<msg type="warning" file="HDLCompiler" num="1016" delta="unknown" >"D:/iseProject/P6_CPU/P6_CPU_V001/mips.v" Line 264: Port <arg fmt="%s" index="1">op</arg> is not connected to this instance
+</msg>
+
+<msg type="warning" file="HDLCompiler" num="1016" delta="unknown" >"D:/iseProject/P6_CPU/P6_CPU_V001/mips.v" Line 311: Port <arg fmt="%s" index="1">D_equal</arg> is not connected to this instance
+</msg>
+
+<msg type="warning" file="Simulator" num="0" delta="unknown" >Unable to copy libPortabilityNOSH.dll to the simulation executable directory: <arg fmt="%s" index="1">boost::filesystem::copy_file: ￏﾵￍﾳￕￒﾲﾻﾵﾽￖﾸﾶﾨﾵￄￂﾷﾾﾶﾡﾣ, &quot;isim\mips_txt_isim_beh.exe.sim\libPortability.dll&quot;</arg>.
+</msg>
+
+</messages>
+

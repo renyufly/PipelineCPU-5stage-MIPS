@@ -1,0 +1,12 @@
+
+
+
+// Instantiate the module
+M_Lext instance_name (
+    .m_data_rdata(m_data_rdata), 
+    .M_Lctrl(M_Lctrl), 
+    .A(A), 
+    .M_WD3(M_WD3)
+    );
+
+

@@ -1,0 +1,15 @@
+
+
+
+// Instantiate the module
+M_DMexc instance_name (
+    .load(load), 
+    .store(store), 
+    .M_excOvDM(M_excOvDM), 
+    .Addr(Addr), 
+    .M_Lctrl(M_Lctrl), 
+    .M_excAdEL(M_excAdEL), 
+    .M_excAdES(M_excAdES)
+    );
+
+

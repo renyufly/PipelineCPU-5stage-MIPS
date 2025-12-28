@@ -1,0 +1,72 @@
+Running: D:\ISE\14.7\ISE_DS\ISE\bin\nt64\unwrapped\fuse.exe -intstyle ise -incremental -lib unisims_ver -lib unimacro_ver -lib xilinxcorelib_ver -lib secureip -o D:/iseProject/P7_MIPS/P7_MIPS_V001/mips_txt_isim_beh.exe -prj D:/iseProject/P7_MIPS/P7_MIPS_V001/mips_txt_beh.prj work.mips_txt work.glbl 
+ISim P.20131013 (signature 0x7708f090)
+Number of CPUs detected in this system: 16
+Turning on mult-threading, number of parallel sub-compilation jobs: 32 
+Determining compilation order of HDL files
+Analyzing Verilog file "D:/iseProject/P7_MIPS/P7_MIPS_V001/W_reg.v" into library work
+Analyzing Verilog file "D:/iseProject/P7_MIPS/P7_MIPS_V001/splitter.v" into library work
+Analyzing Verilog file "D:/iseProject/P7_MIPS/P7_MIPS_V001/npc.v" into library work
+Analyzing Verilog file "D:/iseProject/P7_MIPS/P7_MIPS_V001/M_reg.v" into library work
+Analyzing Verilog file "D:/iseProject/P7_MIPS/P7_MIPS_V001/M_Lext.v" into library work
+Analyzing Verilog file "D:/iseProject/P7_MIPS/P7_MIPS_V001/M_DMexc.v" into library work
+Analyzing Verilog file "D:/iseProject/P7_MIPS/P7_MIPS_V001/M_BE.v" into library work
+Analyzing Verilog file "D:/iseProject/P7_MIPS/P7_MIPS_V001/mux.v" into library work
+Analyzing Verilog file "D:/iseProject/P7_MIPS/P7_MIPS_V001/ifu.v" into library work
+Analyzing Verilog file "D:/iseProject/P7_MIPS/P7_MIPS_V001/hazard.v" into library work
+Analyzing Verilog file "D:/iseProject/P7_MIPS/P7_MIPS_V001/grf.v" into library work
+Analyzing Verilog file "D:/iseProject/P7_MIPS/P7_MIPS_V001/E_reg.v" into library work
+Analyzing Verilog file "D:/iseProject/P7_MIPS/P7_MIPS_V001/E_MD.v" into library work
+Analyzing Verilog file "D:/iseProject/P7_MIPS/P7_MIPS_V001/ext.v" into library work
+Analyzing Verilog file "D:/iseProject/P7_MIPS/P7_MIPS_V001/D_reg.v" into library work
+Analyzing Verilog file "D:/iseProject/P7_MIPS/P7_MIPS_V001/ctrl.v" into library work
+Analyzing Verilog file "D:/iseProject/P7_MIPS/P7_MIPS_V001/CP0.v" into library work
+Analyzing Verilog file "D:/iseProject/P7_MIPS/P7_MIPS_V001/cmp.v" into library work
+Analyzing Verilog file "D:/iseProject/P7_MIPS/P7_MIPS_V001/alu.v" into library work
+Analyzing Verilog file "D:/iseProject/P7_MIPS/P7_MIPS_V001/Timer.v" into library work
+Analyzing Verilog file "D:/iseProject/P7_MIPS/P7_MIPS_V001/CPU.v" into library work
+Analyzing Verilog file "D:/iseProject/P7_MIPS/P7_MIPS_V001/mips.v" into library work
+Analyzing Verilog file "D:/iseProject/P7_MIPS/P7_MIPS_V001/TB.v" into library work
+Analyzing Verilog file "D:/ISE/14.7/ISE_DS/ISE//verilog/src/glbl.v" into library work
+Starting static elaboration
+WARNING:HDLCompiler:1016 - "D:/iseProject/P7_MIPS/P7_MIPS_V001/CPU.v" Line 141: Port E_ALUctrl is not connected to this instance
+WARNING:HDLCompiler:1016 - "D:/iseProject/P7_MIPS/P7_MIPS_V001/CPU.v" Line 163: Port shamt is not connected to this instance
+WARNING:HDLCompiler:1016 - "D:/iseProject/P7_MIPS/P7_MIPS_V001/CPU.v" Line 242: Port D_WD3 is not connected to this instance
+WARNING:HDLCompiler:1016 - "D:/iseProject/P7_MIPS/P7_MIPS_V001/CPU.v" Line 267: Port D_equal is not connected to this instance
+WARNING:HDLCompiler:1016 - "D:/iseProject/P7_MIPS/P7_MIPS_V001/CPU.v" Line 280: Port op is not connected to this instance
+WARNING:HDLCompiler:1016 - "D:/iseProject/P7_MIPS/P7_MIPS_V001/CPU.v" Line 319: Port E_WD3 is not connected to this instance
+WARNING:HDLCompiler:1016 - "D:/iseProject/P7_MIPS/P7_MIPS_V001/CPU.v" Line 349: Port D_equal is not connected to this instance
+WARNING:HDLCompiler:1016 - "D:/iseProject/P7_MIPS/P7_MIPS_V001/CPU.v" Line 363: Port op is not connected to this instance
+WARNING:HDLCompiler:1016 - "D:/iseProject/P7_MIPS/P7_MIPS_V001/CPU.v" Line 449: Port D_equal is not connected to this instance
+Completed static elaboration
+Compiling module F_ifu
+Compiling module D_reg
+Compiling module ctrl
+Compiling module splitter
+Compiling module mux2_5
+Compiling module mux2_32
+Compiling module D_grf
+Compiling module D_ext
+Compiling module cmp
+Compiling module D_npc
+Compiling module E_reg
+Compiling module E_alu
+Compiling module E_MD
+Compiling module M_reg
+Compiling module M_BE
+Compiling module M_DMexc
+Compiling module M_Lext
+Compiling module CP0
+Compiling module W_reg
+Compiling module hazard
+Compiling module CPU
+Compiling module Timer
+Compiling module mips
+Compiling module mips_txt
+Compiling module glbl
+Time Resolution for simulation is 1ps.
+Waiting for 1 sub-compilation(s) to finish...
+WARNING:Simulator - Unable to copy libPortabilityNOSH.dll to the simulation executable directory: boost::filesystem::copy_file: 系统找不到指定的路径。, "isim\mips_txt_isim_beh.exe.sim\libPortability.dll".
+Compiled 25 Verilog Units
+Built simulation executable D:/iseProject/P7_MIPS/P7_MIPS_V001/mips_txt_isim_beh.exe
+Fuse Memory Usage: 37520 KB
+Fuse CPU Usage: 1358 ms

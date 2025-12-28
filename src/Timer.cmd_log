@@ -1,0 +1,1 @@
+vhdtdtfi -lang verilog -prj P7_MIPS_V001 -o D:/iseProject/P7_MIPS/P7_MIPS_V001/Timer.tfi -lib work D:/iseProject/P7_MIPS/P7_MIPS_V001//Timer.v -module Timer -template D:/ISE/14.7/ISE_DS/ISE//data/tfi.tft -deleteonerror 

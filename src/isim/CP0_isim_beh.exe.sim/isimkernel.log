@@ -1,0 +1,29 @@
+Command line:
+   CP0_isim_beh.exe
+     -simmode  gui
+     -simrunnum  0
+     -socket  10585
+
+Tue Dec 13 20:47:29 2022
+
+
+ Elaboration Time: 0.046875 sec
+
+ Current Memory Usage: 5155.55 Meg
+
+ Total Signals          : 29
+ Total Nets             : 197
+ Total Signal Drivers   : 11
+ Total Blocks           : 2
+ Total Primitive Blocks : 2
+ Total Processes        : 14
+ Total Traceable Variables  : 21
+ Total Scalar Nets and Variables : 373
+Total Line Count : 43
+
+ Total Simulation Time: 0.046875 sec
+
+ Current Memory Usage: 5155.55 Meg
+
+Tue Dec 13 20:47:31 2022
+
